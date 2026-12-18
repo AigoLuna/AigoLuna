@@ -35,3 +35,11 @@
 </div>
 
 ###
+
+<br clear="both">
+
+<div data-importer="border">
+  <img style="100%" src="https://capsule-render.vercel.app/api?type=blur&height=100&section=header&reversal=false&fontSize=70&fontColor=#EE82EE&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&textBg=true&theme=gruvbox_light"  />
+</div>
+
+###
