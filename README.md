@@ -7,7 +7,7 @@
 
 ###
 
-<img data-importer="image" align="right" height="150" src="https://www.image2url.com/r2/default/gifs/1797627589991-56957e56-1ae5-43b8-bae0-51e6a0e76b24.gif"  />
+<img data-importer="image" align="right" height="125" src="https://www.image2url.com/r2/default/gifs/1797627589991-56957e56-1ae5-43b8-bae0-51e6a0e76b24.gif"  />
 
 ###
 
@@ -39,7 +39,7 @@
 <br clear="both">
 
 <div data-importer="border">
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=#FF69B4&fontAlign=50&fontAlignY=50&stroke=-&animation=twinkling&descSize=20&descAlign=50&descAlignY=50&textBg=false&color=random"  />
+  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&reversal=false&fontSize=70&fontColor=#FF00FF&fontAlign=50&fontAlignY=50&stroke=-&animation=twinkling&descSize=20&descAlign=50&descAlignY=50&textBg=true&color=#FF00FF"  />
 </div>
 
 ###
